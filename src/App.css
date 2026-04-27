@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* ===== GLOBAL ===== */
+body {
+  @apply bg-black text-gray-200 font-sans;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  @apply w-64 bg-black border-r border-gray-800 p-4 flex flex-col;
+}
+
+/* ===== HEADER ===== */
+.header {
+  @apply sticky top-0 z-30 
+         bg-black/80 backdrop-blur-md 
+         border-b border-gray-800 
+         px-4 py-3 flex items-center justify-between;
+}
+
+/* ===== CHAT AREA ===== */
+.chat-section {
+  @apply flex-1 flex flex-col p-4 overflow-hidden bg-black;
+}
+
+/* ===== AI MESSAGE ===== */
+.message-ai {
+  @apply bg-[#1E293B] border border-gray-700 
+         text-white px-4 py-3 rounded-2xl 
+         max-w-xl shadow-sm;
+}
+
+/* ===== USER MESSAGE ===== */
+.message-user {
+  @apply bg-indigo-600 text-white 
+         px-4 py-3 rounded-2xl 
+         max-w-xl ml-auto;
+}
+
+/* ===== CHAT INPUT ===== */
+.chat-input {
+  @apply mt-4 flex items-center gap-2 
+         bg-[#1E293B] border border-gray-600 
+         rounded-xl px-3 py-2;
+}
+
+.chat-input input {
+  @apply flex-1 bg-transparent text-white 
+         outline-none text-sm placeholder-gray-400;
+}
